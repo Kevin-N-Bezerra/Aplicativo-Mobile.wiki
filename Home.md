@@ -1,1 +1,1 @@
-Welcome to the Aplicativo-Mobile wiki!
+Protótipo do aplicativo mobile 5ive Filmes, desenvolvido para a mostra cultural. Apresenta filmes famosos sendo eles Tropa de Elite, Shrek 3, Harry Potter e as Relíquias da Morte - Parte 2, Bacurau, Um Lugar Silencioso e Detona Ralph. Cada filme possui uma página com suas informações principais (sinospse, direção, produção, gênero, data de lançamento, elenco), além de uma galeria de imagens para representar visualmente a obra
